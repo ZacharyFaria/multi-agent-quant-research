@@ -22,7 +22,6 @@ htmlcov/
 .ipynb_checkpoints
 
 # Local data cache, SQLite ledger files & generated artifacts
-/data/
 /artifacts/
 /outputs/
 *.db
