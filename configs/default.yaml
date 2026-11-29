@@ -1,0 +1,19 @@
+seed: 42
+orchestration:
+  framework: "langgraph-deterministic-fsm"
+  max_iterations: 250
+  human_review_gate_enabled: true
+  critic_temperature: 0.0
+  hypothesis_temperature: 0.7
+sandbox:
+  network_mode: "none"
+  cpus: 2
+  memory_gb: 8
+  timeout_seconds: 120
+validation:
+  dsr_threshold: 0.95
+  pbo_threshold: 0.20
+  t_stat_threshold: 3.0
+  max_annualized_turnover: 4.00
+  cpcv_blocks: 8
+  transaction_cost_bps: 10.0

@@ -1,0 +1,12 @@
+seed: 42
+orchestration:
+  max_iterations: 250
+  human_review_gate_enabled: true
+validation:
+  dsr_threshold: 0.95
+  pbo_threshold: 0.20
+  t_stat_threshold: 3.0
+  max_annualized_turnover: 4.00
+  cpcv_blocks: 8
+  transaction_cost_bps: 10.0
+  slippage_Multipliers: [1.0, 1.5, 2.0, 3.0, 4.0]

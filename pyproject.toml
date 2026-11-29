@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quantagents"
+version = "1.0.0"
+description = "Autonomous Multi-Agent Quant Research System with Pre-Registration Ledger, AST Sandbox, Human Review Gate, CPCV/PBO, and Deflated Sharpe Ratio Falsification"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Zachary Faria"}]
+dependencies = [
+    "numpy>=1.24.0",
+    "pandas>=2.0.0",
+    "scipy>=1.10.0",
+    "pyyaml>=6.0",
+]
+
+[project.scripts]
+quantagents = "cli.main:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["ledger*", "api*", "sandbox*", "core_math*", "data*", "agents*", "cli*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"
