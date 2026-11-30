@@ -7,6 +7,20 @@
 
 An enterprise-grade, deterministic **LangGraph-architected Multi-Agent Quantitative Research System** engineered to rigorously **falsify** trading hypotheses through a **SQLite Pre-Registration Ledger**, a **Network-Gapped AST Execution Sandbox**, an authenticated **Human-in-the-Loop Review Gate**, and **Combinatorial Purged Cross-Validation ($\text{CPCV}$) + Deflated Sharpe Ratio ($\text{DSR}$)** statistical guardrails.
 
+<p align="center">
+  <a href="docs/quantagents-infographic.png">
+    <img src="docs/quantagents-infographic.png" alt="Autonomous Multi-Agent Quant Research System (quantagents) Architecture & Performance Infographic" width="100%" />
+  </a>
+</p>
+
+<div align="center">
+
+| 🎬 Cinematic Video Overview | 📑 Executive Slide Deck (PDF) | 🖼️ High-Res Infographic |
+| :---: | :---: | :---: |
+| [**Watch `quantagents-overview.mp4` on Google Drive**](https://drive.google.com/file/d/1YKJ-nbtPm_o1u0uNthvw-wkmkt8DuT0T/view?usp=sharing) | [**View `quantagents-walkthrough.pdf`**](docs/quantagents-walkthrough.pdf) | [**Open `quantagents-infographic.png`**](docs/quantagents-infographic.png) |
+
+</div>
+
 ---
 
 ## Executive Summary & Core CQF Architecture
@@ -97,6 +111,8 @@ multi-agent-quant-research/
 │   └── feed_manager.py             # REQ-QUANT-002: Point-in-time market feed & <500ms GARCH(1,1) 429 failover
 ├── docs/
 │   ├── README.md                   # Documentation hub & navigation index
+│   ├── quantagents-infographic.png # High-resolution pipeline & falsification infographic
+│   ├── quantagents-walkthrough.pdf # Executive technical walkthrough slide deck (PDF)
 │   ├── research-paper.md           # Academic whitepaper & EVT/CPCV mathematical derivations
 │   ├── technical-blog-post.md      # 5-part practitioner post-mortem & Strategy Graveyard analysis
 │   ├── architecture.md             # FSM diagrams, sequence flows & REQ-to-code traceability matrix
